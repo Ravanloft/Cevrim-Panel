@@ -1,6 +1,6 @@
 {
-  "acik": true,
-  "mesaj": "Panel şu anda kapalı.",
+  "acik": false,
+  "mesaj": "Panel şuan kapalıdır. Kontrol etmesi için bir paket çubuk kıraker bırakabilirsin.",
   "izinli": [],
-  "en_az_surum": 6
+  "en_az_surum": 7
 }
