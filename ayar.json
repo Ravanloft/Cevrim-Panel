@@ -1,5 +1,5 @@
 {
-  "acik": false,
+  "acik": true,
   "mesaj": "Panel şuan kapalı veya bakımdadır. Kurucu'dan bilgi alabilirsiniz.",
   "izinli": [],
   "en_az_surum": 7
